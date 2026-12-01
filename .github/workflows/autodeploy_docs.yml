@@ -1,0 +1,31 @@
+name: Auto-deploy docs whenever a new release is created
+
+on:
+  release:
+    types:
+      - created
+
+permissions:
+  contents: write
+
+jobs:
+  deploy-docs:
+    name: Build and deploy docs to gh-pages
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v6
+      - name: Setup environment for docs deployment
+        uses: actions/setup-python@v6
+        with:
+          python-version: 3.x
+      - name: Install Zensical
+        run: pip install --only-binary=:all: zensical
+      - name: Build documentation
+        run: zensical build --clean
+      - name: Deploy documentation
+        uses: peaceiris/actions-gh-pages@84c30a85c19949d7eee79c4ff27748b70285e453 # v4.1.0
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./site
+          publish_branch: gh-pages

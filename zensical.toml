@@ -1,0 +1,19 @@
+[project]
+site_name = "PatientMatcher documentation"
+site_url = "https://clinical-genomics.github.io/patientMatcher/"
+docs_dir = "docs"
+nav = [
+  { "Home" = "index.md" },
+  { "Docker-based application" = "docker_app.md" },
+  { "Installing the application on a conda environment" = "conda_inst.md" },
+  { "Data types" = "data_types.md" },
+  { "Command line interface" = "cli.md" },
+  { "Phenotype resource files" = "phenotype_resources.md" },
+  { "Server endpoints" = "endpoints.md" },
+  { "Matching algorithm" = "algorithm.md" },
+  { "Matching notifications" = "matching_emails.md" },
+  { "Server error notifications" = "error_emails.md" },
+]
+
+[project.theme]
+variant = "modern"
