@@ -20,7 +20,7 @@ jobs:
         with:
           python-version: 3.x
       - name: Install Zensical
-        run: pip install --only-binary=:all: zensical
+        run: "pip install --only-binary=:all: zensical"
       - name: Build documentation
         run: zensical build --clean
       - name: Deploy documentation
