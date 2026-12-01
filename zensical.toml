@@ -10,7 +10,7 @@ nav = [
   { "Command line interface" = "cli.md" },
   { "Phenotype resource files" = "phenotype_resources.md" },
   { "Server endpoints" = "endpoints.md" },
-  { "Matching algrorithm" = "algorithm.md" },
+  { "Matching algorithm" = "algorithm.md" },
   { "Matching notifications" = "matching_emails.md" },
   { "Server error notifications" = "error_emails.md" },
 ]
