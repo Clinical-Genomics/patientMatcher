@@ -18,11 +18,13 @@ jobs:
       - name: Setup environment for docs deployment
         uses: actions/setup-python@v6
         with:
-          python-version: 3.x
-      - name: Install Zensical
-        run: pip install --only-binary=:all: zensical
+          python-version: "3.12"
+      - name: Install uv
+        run: "pip install --only-binary=:all: uv==0.13.10"
+      - name: Install locked documentation dependencies
+        run: uv sync --locked --extra docs --no-dev --no-install-project --no-build
       - name: Build documentation
-        run: zensical build --clean
+        run: uv run --no-sync zensical build --clean
       - name: Deploy documentation
         uses: peaceiris/actions-gh-pages@84c30a85c19949d7eee79c4ff27748b70285e453 # v4.1.0
         with:

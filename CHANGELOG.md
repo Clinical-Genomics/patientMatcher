@@ -1,6 +1,6 @@
 ## [unreleased]
 ### Changed
-- Switched the documentation site generator from MkDocs to Zensical (#395)
+- Switched the documentation site generator from MkDocs to Zensical (#395, #396)
 
 ## [4.7] - 2026-05-28
 ### Added

@@ -34,6 +34,9 @@ dev = [
   "requests>=2.32.4",
   "flask-mail>=0.10.0"
 ]
+docs = [
+    "zensical==0.1.4 ; python_full_version >= '3.11'",
+]
 
 [project.scripts]
 pmatcher = "patientMatcher.cli.commands:cli"
