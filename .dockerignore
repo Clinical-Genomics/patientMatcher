@@ -1,7 +1,7 @@
 .git
 .github
 .gitignore
-mkdocs.yml
+zensical.toml
 docs
 tests
 Dockerfile

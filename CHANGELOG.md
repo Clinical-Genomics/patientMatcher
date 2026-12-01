@@ -1,3 +1,7 @@
+## [unreleased]
+### Changed
+- Switched the documentation site generator from MkDocs to Zensical
+
 ## [4.7] - 2026-05-28
 ### Added
 - `email`, `additionalContacts` and `roles` in API reference json schema (#380 and #384)

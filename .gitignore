@@ -15,6 +15,7 @@ develop-eggs
 lib
 lib64
 dist/
+site/
 .idea/
 .venv
 
